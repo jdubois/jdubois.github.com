@@ -95,7 +95,7 @@ components:
 
 This is the personal site of a senior practitioner, and it reads like one: a clean, ruled page where the work speaks and the design gets out of the way. The system pairs near-black ink, a calm off-white field, and a single deliberate cobalt for anything interactive. Typographic confidence — a tight geometric-grotesk display over a humanist body, with a monospace reserved for credentials and metadata — carries the whole composition. Density is generous and unhurried; whitespace is the primary layout tool, not boxes.
 
-The personality is **expert, precise, and understated**. Credibility comes from substance shown plainly (25+ years, 200+ talks, 22,000+ GitHub stars), never from marketing flourish. Every surface's job is to orient a visitor and route them to the real artifact — a talk, a repo, the bio — with as little friction as possible.
+The personality is **expert, precise, and understated**. Credibility comes from substance shown plainly (25+ years, 300+ talks, 22,000+ GitHub stars), never from marketing flourish. Every surface's job is to orient a visitor and route them to the real artifact — a talk, a repo, the bio — with as little friction as possible.
 
 It explicitly rejects the **generic AI-generated "SaaS landing" aesthetic**: no gradient blobs or mesh backgrounds, no identical icon-heading-text card grids, no tiny uppercase tracked eyebrows stacked above every section, no hero-metric templates, no gradient text. It is not a flashy over-animated personal-brand site, and it is not a corporate stock-photo template. When in doubt, remove decoration.
 

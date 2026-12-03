@@ -46,7 +46,7 @@ The single authoritative source on Julien Dubois, maintained by Julien himself: 
 
 ## Brand Personality
 
-**Expert · Precise · Understated.** A senior practitioner's voice, not a marketer's. Concise, professional, and developer-focused; confidence comes from substance (25+ years, 200+ talks, 22,000+ GitHub stars, real Open Source) shown plainly rather than asserted. The "engineering notebook" feel — legible, deliberate, lightly technical (mono labels, code where it earns its place) — is the personality. It should evoke quiet authority and trust, never hype.
+**Expert · Precise · Understated.** A senior practitioner's voice, not a marketer's. Concise, professional, and developer-focused; confidence comes from substance (25+ years, 300+ talks, 22,000+ GitHub stars, real Open Source) shown plainly rather than asserted. The "engineering notebook" feel — legible, deliberate, lightly technical (mono labels, code where it earns its place) — is the personality. It should evoke quiet authority and trust, never hype.
 
 ## Anti-references
 
@@ -57,7 +57,7 @@ The single authoritative source on Julien Dubois, maintained by Julien himself: 
 
 ## Evidence on Hand
 
-- Track record, stated plainly: 25+ years, 200+ international talks (Devoxx, SpringOne, Microsoft Build…), JHipster with 22,000+ GitHub stars, Java Champion.
+- Track record, stated plainly: 25+ years, 300+ international talks (Devoxx, SpringOne, Microsoft Build…), JHipster with 22,000+ GitHub stars, Java Champion.
 - Real artifacts: the slide decks in `conferences/`, the book *Spring par la pratique* (`book.html`), photos in `img/photos/`, and the projects on GitHub (JHipster, Dr JSkill, BootUI, Coffilot, LangChain4j, Spring AI).
 - No testimonials, endorsements or third-party quotes exist; do not invent any.
 
