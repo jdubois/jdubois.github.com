@@ -974,7 +974,7 @@ lang: fr
     </div>
 
     <div class="banner mt-md" style="font-size:.73em;">
-        Après 12 semaines et <span class="ink fw-700" style="color:inherit;">552 PRs mergées de plus</span>, la taxe de maintenance n'est toujours pas tombée. <span style="text-decoration:underline;text-decoration-color:rgba(255,255,255,.55);">C'est le harness qui rembourse son coût initial.</span>
+        Après six mois et <span class="ink fw-700" style="color:inherit;">plus de 1 300 nouvelles PRs mergées</span>, la taxe de maintenance n'est toujours pas tombée. <span style="text-decoration:underline;text-decoration-color:rgba(255,255,255,.55);">C'est le harness qui rembourse son coût initial.</span>
     </div>
 </section>
 
@@ -1287,41 +1287,41 @@ lang: fr
         <div class="card t-blue">
             <h3 class="blue">🔎 Voyez l'intérieur de votre application</h3>
             <ul class="compact">
-                <li>Routes HTTP, beans, configuration, caches, traces SQL, messaging et diagnostics JVM</li>
-                <li>Nouvelle <span class="ink fw-700">CLI bootui</span> : interrogez les mêmes diagnostics depuis des scripts ou un terminal</li>
+                <li>Live Activity, <span class="ink fw-700">Runtime Insights</span>, routes, beans, traces SQL et agent Java optionnel</li>
+                <li><span class="ink fw-700">CLI bootui</span> : interrogez les mêmes diagnostics depuis un terminal ou la CI</li>
             </ul>
         </div>
         <div class="card t-amber">
             <h3 class="amber">🩺 Des advisors qui vous disent ce qui ne va pas</h3>
             <ul class="compact">
-                <li>Sécurité, mémoire, bases de données, Hibernate, REST, architecture et readiness native-image</li>
-                <li>Vérification des CVE en direct via le flux OSV, sur votre véritable arbre de dépendances</li>
+                <li>Neuf advisors notés : sécurité, mémoire, bases de données, Hibernate, REST, architecture…</li>
+                <li>Advisor <span class="ink fw-700">Dependencies</span> : CVE en direct via OSV, triage VEX CycloneDX et licences</li>
             </ul>
         </div>
         <div class="card t-emerald">
             <h3 class="emerald">🤖 Et il rend vos agents plus intelligents</h3>
             <ul class="compact">
-                <li><span class="ink fw-700">Serveur MCP</span> optionnel : les agents lisent les diagnostics d'exécution et lancent les advisors</li>
-                <li>Fonctionne avec <span class="ink fw-700">Coffilot</span> dans la Copilot App pour builder, lancer et scanner votre application</li>
+                <li><span class="ink fw-700">Serveur MCP</span> optionnel et <span class="ink fw-700">skill BootUI</span> pour Copilot, Claude Code et Cursor</li>
+                <li>S'intègre à <span class="ink fw-700">Coffilot</span> dans la Copilot App, avec une <span class="ink fw-700">GitHub Action</span> pour la CI</li>
             </ul>
         </div>
     </div>
 
     <div class="mt-md" style="display:flex;justify-content:center;">
-        <div class="snippet"><span class="c">&lt;!-- Starter Spring Boot MVC · à utiliser uniquement en développement --&gt;</span>
+        <div class="snippet"><span class="c">&lt;!-- Starter Spring Boot (MVC &amp; WebFlux) · à utiliser uniquement en développement --&gt;</span>
 <span class="k">&lt;dependency&gt;</span>
   <span class="k">&lt;groupId&gt;</span>com.julien-dubois.bootui<span class="k">&lt;/groupId&gt;</span>
   <span class="k">&lt;artifactId&gt;</span>bootui-spring-boot-starter<span class="k">&lt;/artifactId&gt;</span>
-  <span class="k">&lt;version&gt;</span>1.16.0<span class="k">&lt;/version&gt;</span>
+  <span class="k">&lt;version&gt;</span>2.7.0<span class="k">&lt;/version&gt;</span>
 <span class="k">&lt;/dependency&gt;</span></div>
     </div>
 
     <div class="banner green mt-sm">
         <span class="txt-sm">
-            ⭐ <span class="repo-pill">github.com/jdubois/boot-ui</span> &nbsp;·&nbsp; <b>288 étoiles</b> &nbsp;·&nbsp; Apache 2.0 &nbsp;·&nbsp; documentation sur <b>julien-dubois.com/boot-ui</b>
+            ⭐ <span class="repo-pill">github.com/jdubois/boot-ui</span> &nbsp;·&nbsp; <b>358 étoiles</b> &nbsp;·&nbsp; Apache 2.0 &nbsp;·&nbsp; documentation sur <b>julien-dubois.com/boot-ui</b>
         </span>
     </div>
-    <aside class="notes">Instantané vérifié le 8 septembre 2026 : 288 étoiles GitHub et dernier tag v1.16.0. Sources : https://github.com/jdubois/boot-ui, https://github.com/jdubois/boot-ui/blob/v1.16.0/docs/SETUP.md et https://github.com/jdubois/boot-ui/blob/v1.16.0/CHANGELOG.md. La version 1.16.0 ajoute la CLI et le panneau Command Line. Le README actuel documente l'intégration avec Coffilot. L'ancien nombre approximatif de panneaux est omis, car les routes de l'interface et le catalogue de panneaux du backend ne comptent pas les mêmes éléments, et la disponibilité varie selon le runtime et les dépendances. L'exemple montre le starter MVC ; WebFlux et Quarkus ont leurs propres instructions d'installation. BootUI s'active en développement local et ne doit pas être déployé en production. Le MCP est optionnel ; la CLI est un transport distinct pour les mêmes diagnostics.</aside>
+    <aside class="notes">Instantané vérifié le 10 décembre 2026 : 358 étoiles GitHub et dernier tag v2.7.0 (8 décembre 2026). Sources : https://github.com/jdubois/boot-ui, https://github.com/jdubois/boot-ui/blob/v2.7.0/docs/SETUP.md, https://github.com/jdubois/boot-ui/blob/v2.7.0/docs/setup/quarkus.md, https://github.com/jdubois/boot-ui/blob/v2.7.0/docs/CI.md et https://github.com/jdubois/boot-ui/blob/v2.7.0/CHANGELOG.md. Depuis la 2.0, un seul starter Spring Boot couvre Spring MVC et WebFlux ; Quarkus utilise bootui-quarkus sur Quarkus 3 (Java 17+) ou bootui-quarkus-4 sur Quarkus 4 (Java 21+, ajouté en 2.7.0). BootUI 2.x ajoute le journal d'exécution SQL durable, Runtime Insights avec comparaison entre exécutions et l'instrumentation optionnelle via -javaagent, tandis que la 2.7.0 renomme Vulnerabilities en Dependencies avec triage VEX CycloneDX et analyse locale des licences. Neuf advisors notés alimentent la Scorecard (Architecture, REST API, Spring/Quarkus, Database, Hibernate, Memory, Security, Pentesting et Dependencies), aux côtés des panneaux GraalVM et CRaC. BootUI s'active en développement local et ne doit pas être déployé en production. Le MCP est optionnel ; la CLI, le skill et les plugins BootUI, Coffilot et la GitHub Action réutilisent les mêmes diagnostics locaux.</aside>
 </section>
 
 

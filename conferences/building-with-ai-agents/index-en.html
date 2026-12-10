@@ -975,7 +975,7 @@ lang: en
     </div>
 
     <div class="banner mt-md" style="font-size:.73em;">
-        12 weeks and <span class="ink fw-700" style="color:inherit;">552 more merged PRs</span> later, the maintenance tax still hasn't come due. <span style="text-decoration:underline;text-decoration-color:rgba(255,255,255,.55);">That's the harness paying back its up-front cost.</span>
+        Six months and <span class="ink fw-700" style="color:inherit;">1,300+ more merged PRs</span> later, the maintenance tax still hasn't come due. <span style="text-decoration:underline;text-decoration-color:rgba(255,255,255,.55);">That's the harness paying back its up-front cost.</span>
     </div>
 </section>
 
@@ -1082,25 +1082,25 @@ lang: en
     </p>
 
     <div class="grid-4" style="margin-bottom:.55em;">
-        <div class="card t-blue"><div class="stat-num blue">63</div><div class="stat-label">lines of always-on house rules <span style="opacity:.7;">copilot-instructions.md</span></div></div>
-        <div class="card t-cyan"><div class="stat-num cyan">6</div><div class="stat-label">path-scoped rule files <span style="opacity:.7;">156 lines, glob-attached</span></div></div>
-        <div class="card t-teal"><div class="stat-num teal">2,083</div><div class="stat-label">lines of CI <span style="opacity:.7;">8 workflows · 121 steps</span></div></div>
-        <div class="card t-violet"><div class="stat-num violet">641</div><div class="stat-label">test files <span style="opacity:.7;">536 Java · 105 Playwright</span></div></div>
+        <div class="card t-blue"><div class="stat-num blue">90</div><div class="stat-label">lines of always-on house rules <span style="opacity:.7;">AGENTS.md</span></div></div>
+        <div class="card t-cyan"><div class="stat-num cyan">8</div><div class="stat-label">path-scoped rule files <span style="opacity:.7;">397 lines, glob-attached</span></div></div>
+        <div class="card t-teal"><div class="stat-num teal">4,838</div><div class="stat-label">lines of CI <span style="opacity:.7;">13 workflows · 344 steps</span></div></div>
+        <div class="card t-violet"><div class="stat-num violet">1,690</div><div class="stat-label">test files <span style="opacity:.7;">1,501 Java · 189 Playwright</span></div></div>
     </div>
 
     <div class="grid-2">
         <div class="card t-indigo">
             <h3 class="indigo">📋 Keep the always-on file short</h3>
             <ul>
-                <li><span class="ink fw-700">Static</span> — 63 lines sent on <em>every</em> call. You pay for it every time, so it stays short</li>
-                <li><span class="ink fw-700">Dynamic</span> — 6 rule files attach only when their glob matches. Quarkus rules never load for a Vue change</li>
+                <li><span class="ink fw-700">Static</span> — 90 lines sent on <em>every</em> call. You pay for it every time, so it stays short</li>
+                <li><span class="ink fw-700">Dynamic</span> — 8 rule files attach only when their glob matches. Quarkus rules never load for a Vue change</li>
             </ul>
         </div>
         <div class="card t-amber">
             <h3 class="amber">📐 Put the detail in the spec</h3>
             <ul>
-                <li><span class="ink fw-700">2,670 lines</span> in <span class="mono">SPECIFICATION.md</span> — the behaviour contract</li>
-                <li>~13,700 doc lines total, reviewed in PRs exactly like code</li>
+                <li><span class="ink fw-700">4,426 lines</span> in <span class="mono">docs/SPECIFICATION.md</span> — the behaviour contract</li>
+                <li>~36,700 doc lines total, reviewed in PRs exactly like code</li>
             </ul>
         </div>
     </div>
@@ -1110,8 +1110,9 @@ lang: en
     </div>
 
     <div class="txt-sm muted mt-sm center">
-        ~220 lines of instructions steer 2,083 lines of CI and 641 test files. Keep always-on instructions short; load task-specific details only when needed.
+        ~490 lines of instructions steer 4,838 lines of CI and 1,690 test files. Keep always-on instructions short; load task-specific details only when needed.
     </div>
+    <aside class="notes">Repository snapshot at BootUI v2.7.0 (8 December 2026). Always-on instructions live in AGENTS.md (90 lines), with an 8-line pointer in .github/copilot-instructions.md so every agent runtime shares one source of truth. Eight path-scoped files under .github/instructions/*.instructions.md total 397 lines; the repo also carries three custom agents under .github/agents/ and two development skills under .github/skills/. CI counts the 13 hand-authored YAML workflows in .github/workflows/ (4,838 lines, 344 steps), excluding the generated 2,342-line code-simplifier.lock.yml lockfile compiled from the 36-line code-simplifier.md agentic workflow. Test files count 1,501 Java *Test*.java files and 189 Playwright .spec.* files (1,690 total, plus 21 additional *IT.java/*Tests.java classes and 197 Python/JS CI script tests). Documentation counts 4,426 lines in docs/SPECIFICATION.md out of 36,661 lines across 70 Markdown files under docs/.</aside>
 </section>
 
 <!-- ══════════════════════════════════════════════════════════════
@@ -1709,41 +1710,41 @@ lang: en
         <div class="card t-blue">
             <h3 class="blue">🔎 See inside your app</h3>
             <ul class="compact">
-                <li>HTTP routes, beans, config, caches, SQL traces, messaging and JVM diagnostics</li>
-                <li>New <span class="ink fw-700">bootui CLI</span>: query the same diagnostics from scripts or a terminal</li>
+                <li>Live Activity, <span class="ink fw-700">Runtime Insights</span>, routes, beans, SQL traces &amp; optional Java agent</li>
+                <li><span class="ink fw-700">bootui CLI</span>: query the same diagnostics from scripts, a terminal or CI gates</li>
             </ul>
         </div>
         <div class="card t-amber">
             <h3 class="amber">🩺 Advisors that tell you what's wrong</h3>
             <ul class="compact">
-                <li>Security, memory, databases, Hibernate, REST, architecture and native-image readiness</li>
-                <li>Live CVE checks against the OSV feed for your actual dependency tree</li>
+                <li>Nine scored advisors across security, memory, databases, Hibernate, REST &amp; architecture</li>
+                <li><span class="ink fw-700">Dependencies</span> advisor: live OSV CVE checks, CycloneDX VEX triage &amp; licence evidence</li>
             </ul>
         </div>
         <div class="card t-emerald">
             <h3 class="emerald">🤖 And it makes your agents smarter</h3>
             <ul class="compact">
-                <li>Opt-in <span class="ink fw-700">MCP server</span>: agents read runtime diagnostics and run advisors</li>
-                <li>Pairs with <span class="ink fw-700">Coffilot</span> in the Copilot App to build, run and scan your app</li>
+                <li>Opt-in <span class="ink fw-700">MCP server</span> &amp; <span class="ink fw-700">BootUI skill</span> for Copilot, Claude Code and Cursor</li>
+                <li>Pairs with <span class="ink fw-700">Coffilot</span> in the Copilot App, plus a <span class="ink fw-700">GitHub Action</span> for CI checks</li>
             </ul>
         </div>
     </div>
 
     <div class="mt-md" style="display:flex;justify-content:center;">
-        <div class="snippet"><span class="c">&lt;!-- Spring Boot MVC starter · use only in development --&gt;</span>
+        <div class="snippet"><span class="c">&lt;!-- Spring Boot starter (MVC &amp; WebFlux) · use only in development --&gt;</span>
 <span class="k">&lt;dependency&gt;</span>
   <span class="k">&lt;groupId&gt;</span>com.julien-dubois.bootui<span class="k">&lt;/groupId&gt;</span>
   <span class="k">&lt;artifactId&gt;</span>bootui-spring-boot-starter<span class="k">&lt;/artifactId&gt;</span>
-  <span class="k">&lt;version&gt;</span>1.16.0<span class="k">&lt;/version&gt;</span>
+  <span class="k">&lt;version&gt;</span>2.7.0<span class="k">&lt;/version&gt;</span>
 <span class="k">&lt;/dependency&gt;</span></div>
     </div>
 
     <div class="banner green mt-sm">
         <span class="txt-sm">
-            ⭐ <span class="repo-pill">github.com/jdubois/boot-ui</span> &nbsp;·&nbsp; <b>288 stars</b> &nbsp;·&nbsp; Apache 2.0 &nbsp;·&nbsp; docs at <b>julien-dubois.com/boot-ui</b>
+            ⭐ <span class="repo-pill">github.com/jdubois/boot-ui</span> &nbsp;·&nbsp; <b>358 stars</b> &nbsp;·&nbsp; Apache 2.0 &nbsp;·&nbsp; docs at <b>julien-dubois.com/boot-ui</b>
         </span>
     </div>
-    <aside class="notes">Snapshot checked on 8 September 2026: 288 GitHub stars and latest tag v1.16.0. Sources: https://github.com/jdubois/boot-ui, https://github.com/jdubois/boot-ui/blob/v1.16.0/docs/SETUP.md and https://github.com/jdubois/boot-ui/blob/v1.16.0/CHANGELOG.md. Version 1.16.0 adds the CLI and Command Line panel. The current README documents Coffilot integration. The old approximate panel count is omitted because UI routes and the backend panel catalog count different surfaces, and availability varies by runtime and dependencies. The example is the MVC starter; WebFlux and Quarkus have their own setup instructions. BootUI activates in local development and must not be deployed in production. MCP is opt-in; the CLI is a separate transport for the same diagnostics.</aside>
+    <aside class="notes">Snapshot checked on 10 December 2026: 358 GitHub stars and latest tag v2.7.0 (8 December 2026). Sources: https://github.com/jdubois/boot-ui, https://github.com/jdubois/boot-ui/blob/v2.7.0/docs/SETUP.md, https://github.com/jdubois/boot-ui/blob/v2.7.0/docs/setup/quarkus.md, https://github.com/jdubois/boot-ui/blob/v2.7.0/docs/CI.md and https://github.com/jdubois/boot-ui/blob/v2.7.0/CHANGELOG.md. Since 2.0, one Spring Boot starter covers both Spring MVC and WebFlux; Quarkus uses bootui-quarkus on Quarkus 3 (Java 17+) or bootui-quarkus-4 on Quarkus 4 (Java 21+, added in 2.7.0). BootUI 2.x adds the durable SQL runtime journal, Runtime Insights with run comparison, and optional -javaagent instrumentation, while 2.7.0 renames Vulnerabilities to Dependencies with CycloneDX VEX triage and local licence evidence. Nine severity-scored advisors feed the Scorecard (Architecture, REST API, Spring/Quarkus, Database, Hibernate, Memory, Security, Pentesting and Dependencies), alongside GraalVM and CRaC readiness panels. BootUI activates in local development and must not be deployed in production. MCP is opt-in; the CLI, BootUI agent skill/plugins, Coffilot and the GitHub Action reuse the same local-only diagnostics.</aside>
 </section>
 
 <!-- ══════════════════════════════════════════════════════════════
