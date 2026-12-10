@@ -974,7 +974,7 @@ lang: en
     </div>
 
     <div class="banner mt-md" style="font-size:.73em;">
-        12 weeks and <span class="ink fw-700" style="color:inherit;">552 more merged PRs</span> later, the maintenance tax still hasn't come due. <span style="text-decoration:underline;text-decoration-color:rgba(255,255,255,.55);">That's the harness paying back its up-front cost.</span>
+        Six months and <span class="ink fw-700" style="color:inherit;">1,300+ more merged PRs</span> later, the maintenance tax still hasn't come due. <span style="text-decoration:underline;text-decoration-color:rgba(255,255,255,.55);">That's the harness paying back its up-front cost.</span>
     </div>
 </section>
 
@@ -1287,41 +1287,41 @@ lang: en
         <div class="card t-blue">
             <h3 class="blue">🔎 See inside your app</h3>
             <ul class="compact">
-                <li>HTTP routes, beans, config, caches, SQL traces, messaging and JVM diagnostics</li>
-                <li>New <span class="ink fw-700">bootui CLI</span>: query the same diagnostics from scripts or a terminal</li>
+                <li>Live Activity, <span class="ink fw-700">Runtime Insights</span>, routes, beans, SQL traces &amp; optional Java agent</li>
+                <li><span class="ink fw-700">bootui CLI</span>: query the same diagnostics from scripts, a terminal or CI gates</li>
             </ul>
         </div>
         <div class="card t-amber">
             <h3 class="amber">🩺 Advisors that tell you what's wrong</h3>
             <ul class="compact">
-                <li>Security, memory, databases, Hibernate, REST, architecture and native-image readiness</li>
-                <li>Live CVE checks against the OSV feed for your actual dependency tree</li>
+                <li>Nine scored advisors across security, memory, databases, Hibernate, REST &amp; architecture</li>
+                <li><span class="ink fw-700">Dependencies</span> advisor: live OSV CVE checks, CycloneDX VEX triage &amp; licence evidence</li>
             </ul>
         </div>
         <div class="card t-emerald">
             <h3 class="emerald">🤖 And it makes your agents smarter</h3>
             <ul class="compact">
-                <li>Opt-in <span class="ink fw-700">MCP server</span>: agents read runtime diagnostics and run advisors</li>
-                <li>Pairs with <span class="ink fw-700">Coffilot</span> in the Copilot App to build, run and scan your app</li>
+                <li>Opt-in <span class="ink fw-700">MCP server</span> &amp; <span class="ink fw-700">BootUI skill</span> for Copilot, Claude Code and Cursor</li>
+                <li>Pairs with <span class="ink fw-700">Coffilot</span> in the Copilot App, plus a <span class="ink fw-700">GitHub Action</span> for CI checks</li>
             </ul>
         </div>
     </div>
 
     <div class="mt-md" style="display:flex;justify-content:center;">
-        <div class="snippet"><span class="c">&lt;!-- Spring Boot MVC starter · use only in development --&gt;</span>
+        <div class="snippet"><span class="c">&lt;!-- Spring Boot starter (MVC &amp; WebFlux) · use only in development --&gt;</span>
 <span class="k">&lt;dependency&gt;</span>
   <span class="k">&lt;groupId&gt;</span>com.julien-dubois.bootui<span class="k">&lt;/groupId&gt;</span>
   <span class="k">&lt;artifactId&gt;</span>bootui-spring-boot-starter<span class="k">&lt;/artifactId&gt;</span>
-  <span class="k">&lt;version&gt;</span>1.16.0<span class="k">&lt;/version&gt;</span>
+  <span class="k">&lt;version&gt;</span>2.7.0<span class="k">&lt;/version&gt;</span>
 <span class="k">&lt;/dependency&gt;</span></div>
     </div>
 
     <div class="banner green mt-sm">
         <span class="txt-sm">
-            ⭐ <span class="repo-pill">github.com/jdubois/boot-ui</span> &nbsp;·&nbsp; <b>288 stars</b> &nbsp;·&nbsp; Apache 2.0 &nbsp;·&nbsp; docs at <b>julien-dubois.com/boot-ui</b>
+            ⭐ <span class="repo-pill">github.com/jdubois/boot-ui</span> &nbsp;·&nbsp; <b>358 stars</b> &nbsp;·&nbsp; Apache 2.0 &nbsp;·&nbsp; docs at <b>julien-dubois.com/boot-ui</b>
         </span>
     </div>
-    <aside class="notes">Snapshot checked on 8 September 2026: 288 GitHub stars and latest tag v1.16.0. Sources: https://github.com/jdubois/boot-ui, https://github.com/jdubois/boot-ui/blob/v1.16.0/docs/SETUP.md and https://github.com/jdubois/boot-ui/blob/v1.16.0/CHANGELOG.md. Version 1.16.0 adds the CLI and Command Line panel. The current README documents Coffilot integration. The old approximate panel count is omitted because UI routes and the backend panel catalog count different surfaces, and availability varies by runtime and dependencies. The example is the MVC starter; WebFlux and Quarkus have their own setup instructions. BootUI activates in local development and must not be deployed in production. MCP is opt-in; the CLI is a separate transport for the same diagnostics.</aside>
+    <aside class="notes">Snapshot checked on 10 December 2026: 358 GitHub stars and latest tag v2.7.0 (8 December 2026). Sources: https://github.com/jdubois/boot-ui, https://github.com/jdubois/boot-ui/blob/v2.7.0/docs/SETUP.md, https://github.com/jdubois/boot-ui/blob/v2.7.0/docs/setup/quarkus.md, https://github.com/jdubois/boot-ui/blob/v2.7.0/docs/CI.md and https://github.com/jdubois/boot-ui/blob/v2.7.0/CHANGELOG.md. Since 2.0, one Spring Boot starter covers both Spring MVC and WebFlux; Quarkus uses bootui-quarkus on Quarkus 3 (Java 17+) or bootui-quarkus-4 on Quarkus 4 (Java 21+, added in 2.7.0). BootUI 2.x adds the durable SQL runtime journal, Runtime Insights with run comparison, and optional -javaagent instrumentation, while 2.7.0 renames Vulnerabilities to Dependencies with CycloneDX VEX triage and local licence evidence. Nine severity-scored advisors feed the Scorecard (Architecture, REST API, Spring/Quarkus, Database, Hibernate, Memory, Security, Pentesting and Dependencies), alongside GraalVM and CRaC readiness panels. BootUI activates in local development and must not be deployed in production. MCP is opt-in; the CLI, BootUI agent skill/plugins, Coffilot and the GitHub Action reuse the same local-only diagnostics.</aside>
 </section>
 
 
