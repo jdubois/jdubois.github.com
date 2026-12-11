@@ -1405,7 +1405,7 @@ lang: en
             <div class="gh-foot"><span class="gh-part">Part 03 · The GitHub advantage</span></div>
         </div>
     </div>
-    <aside class="notes">A closing section adapted from the GitHub advantage slides in the AI coding presentation. Connect the recipe to GitHub's delivery platform, then explain how Auto, caching and HydraFusion change the economics. The original presentation before this section is unchanged.</aside>
+    <aside class="notes">A closing section adapted from the GitHub advantage slides in the AI coding presentation. Connect the recipe to GitHub's delivery platform, then explain how Auto, caching and Copilot Fusion change the economics. The original presentation before this section is unchanged.</aside>
 </section>
 
 <section id="github-loop" class="closing-section">
@@ -1610,55 +1610,58 @@ lang: en
     <aside class="notes">Input falls from $0.50 to $0.095, an 81% reduction, but output remains $0.30. Total savings are 50.625%. GPT-5.5 has no cache-write charge in this table; other models do. Cache hits are not guaranteed. This is input-context reuse, not replaying a previous answer. Do not pad prompts to chase cache hits. The original deck's aggregate cache figures are separate from this illustrative per-call calculation.</aside>
 </section>
 
-<section id="auto" class="closing-section">
-    <h2>🎯 Auto: let GitHub route the task</h2>
-    <div class="grid-2">
-        <div class="card t-blue">
-            <h3>🧠 Match the work to the model</h3>
-            <ul>
-                <li>Evaluate task complexity and reasoning needs</li>
-                <li>Consider model health and availability</li>
-                <li>Respect your plan and administrator policies</li>
-            </ul>
-        </div>
-        <div class="card t-violet">
-            <h3>♻️ Cache-aware routing</h3>
-            <ul>
-                <li>Route along natural cache boundaries</li>
-                <li>Preserve prompt-cache reuse where possible</li>
-                <li>See which model handled the response</li>
-            </ul>
-        </div>
-    </div>
-    <div class="banner green mt-md"><b>10% off model costs on paid plans</b> versus selecting the same model directly.</div>
-    <p class="txt-sm muted mt-md center">In the CLI: <span class="mono ink">/model</span> → Auto. A suitable model, not a promise of the cheapest run.</p>
-    <p class="closing-source"><a href="https://docs.github.com/en/copilot/concepts/models/auto-model-selection" target="_blank" rel="noopener noreferrer">Auto model selection</a> · <a href="https://github.blog/changelog/2026-07-01-copilot-cli-auto-model-selection-routes-based-on-task/" target="_blank" rel="noopener noreferrer">CLI routing and billing</a> · 7 September 2026.</p>
-    <aside class="notes">Task-optimized Auto is available in CLI, the Copilot app, cloud agent, GitHub web chat and VS Code. Some other IDEs use availability/reliability optimization instead. Cache-aware routing refers to choosing routing points that preserve useful prefix reuse, not changing the model midway through a call or constantly switching models. GitHub documents routing along natural cache boundaries but does not specify the exact conditions for rerouting an existing conversation. If a later call uses a different model, that model cannot reuse the previous model's cached computation. The 10% discount compares against the same selected model, not whatever model you would otherwise have chosen. Legacy annual request-based plans apply it to the multiplier instead of token credits. Model pools can change.</aside>
-</section>
-
 <section id="hydrafusion" class="closing-section">
-    <h2>🐉 HydraFusion: orchestrate the models</h2>
-    <p class="txt-sm muted closing-lede">Research preview announced <span class="ink fw-700">4 September 2026</span>.</p>
+    <h2>Copilot Fusion: three ways to run a turn</h2>
+    <p class="txt-sm muted closing-lede">For each turn, Fusion picks a workflow, then a model and reasoning effort for every role in it.</p>
     <div class="grid-3">
         <div class="card t-blue">
             <h3>⚡ Single</h3>
-            <div class="txt-sm muted">One selected model handles the task directly.</div>
-            <p class="txt-xs blue fw-700 mt-sm">Avoid extra calls.</p>
+            <ul>
+                <li>One model handles the turn</li>
+                <li>No extra calls, no extra latency</li>
+                <li>Most turns end here</li>
+            </ul>
         </div>
         <div class="card t-violet">
             <h3>🪜 Cascade</h3>
-            <div class="txt-sm muted">An efficient model tries first. A quality gate can escalate to a stronger model.</div>
-            <p class="txt-xs violet fw-700 mt-sm">Spend more when needed.</p>
+            <ul>
+                <li>An efficient model drafts</li>
+                <li>A read-only judge scores it from 1 to 5</li>
+                <li>Below 3, a stronger model repairs it</li>
+            </ul>
         </div>
         <div class="card t-teal">
             <h3>🔍 Critique</h3>
-            <div class="txt-sm muted">Draft, get an independent cross-family review, then revise once.</div>
-            <p class="txt-xs teal fw-700 mt-sm">Pay for a second perspective.</p>
+            <ul>
+                <li>One model drafts</li>
+                <li>Up to 3 critics from another model family review in parallel</li>
+                <li>The original model revises</li>
+            </ul>
         </div>
     </div>
-    <div class="banner night mt-md">Auto routes to a model.<br><b>HydraFusion can orchestrate several model calls.</b></div>
-    <p class="closing-source"><a href="https://github.blog/ai-and-ml/github-copilot/project-hydrafusion-frontier-quality-via-multi-model-orchestration/" target="_blank" rel="noopener noreferrer">GitHub: Project HydraFusion</a> · preview behavior and availability may change.</p>
-    <aside class="notes">Select HydraFusion as a model where the preview is available. It selects runtime patterns using task capability signals to balance quality, latency and cost. The critic is isolated and read-only; solvers retain the normal permission-aware agent loop. GitHub describes bounded execution, validated changes and accounting for every leg, including retries and fallbacks. This is distinct from Auto and is not simply three parallel agents. The article's publication date is September 4.</aside>
+    <div class="banner night mt-md">One root model owns the conversation, so <b>prompt-cache reuse survives</b>.<br>Judges and critics read the work; they never take over the context.</div>
+    <p class="txt-sm muted mt-md center">You pick an effort level: <b>Standard</b>, <b>High</b> or <b>Max</b>. Higher levels unlock more workflows and stronger models.</p>
+    <p class="closing-source"><a href="https://docs.github.com/en/copilot/concepts/models/copilot-fusion" target="_blank" rel="noopener noreferrer">Copilot Fusion docs</a> · <a href="https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/" target="_blank" rel="noopener noreferrer">How GitHub built it</a> · generally available on all Copilot plans.</p>
+    <aside class="notes">Copilot Fusion grew out of Project HydraFusion. The workflow is chosen per turn, so a session can start with Single and use Critique later. Workflows pay off on long, verifiable, multi-step tasks; on conversational turns no workflow beat the best single model, which is why most turns stay Single. For follow-up turns Fusion prefers to keep the current root model and switches only when the task genuinely changes; keeping the root by default cut root-model changes from 52% to 37% of turns. Before running a plan it checks access and live model health, and falls back to one healthy model instead of failing. Standard allows a handful of efficient plans; Max opens more than 150, including the strongest models at their highest reasoning effort. Administrators control which models Fusion may use.</aside>
+</section>
+
+<section id="fusion-benchmark" class="closing-section">
+    <h2>🏆 #1 on the Artificial Analysis Coding Agent Index</h2>
+    <p class="txt-sm muted closing-lede">Complete agents (model + harness) run independently by Artificial Analysis · 17 agents · v2.1, 4 December 2026.</p>
+    <table class="dtable closing-table">
+        <thead><tr><th scope="col">Agent</th><th scope="col" class="green-h">Index</th><th scope="col">Cost / task</th><th scope="col">Tokens / task</th><th scope="col">Time / task</th></tr></thead>
+        <tbody>
+            <tr class="closing-lead"><td>GitHub Copilot Fusion Max</td><td class="num">60</td><td class="num">$4.13</td><td class="num">7.7M</td><td class="num">30 min</td></tr>
+            <tr><td>Antigravity CLI · Gemini 4 Neon (xhigh)</td><td class="num">59</td><td class="num">$6.86</td><td class="num">13.8M</td><td class="num">31 min</td></tr>
+            <tr><td>Claude Code · Claude Fable 5.2 (xhigh)</td><td class="num">58</td><td class="num">$15.47</td><td class="num">9.8M</td><td class="num">53 min</td></tr>
+            <tr><td>Devin Fusion · Opus 5.5 (max) + GPT-6 Luna (high)</td><td class="num">58</td><td class="num">$8.75</td><td class="num">12.4M</td><td class="num">55 min</td></tr>
+            <tr><td>Claude Code · Claude Opus 5.5 (max)</td><td class="num">58</td><td class="num">$12.61</td><td class="num">15.9M</td><td class="num">66 min</td></tr>
+        </tbody>
+    </table>
+    <div class="banner green mt-md">Top score at the <b>lowest cost per task of the top five</b>.<br>Vs. Claude Code + Opus 5.5 (max): 67% cheaper, about half the tokens, less than half the time.</div>
+    <p class="txt-sm muted mt-md center">Index = FrontierCode-AA 2.0 + Terminal-Bench 4.1 + SWE-Atlas-QnA-AA, equally weighted. On Terminal-Bench 4.1 alone: <b>#1 at 71.2%</b>, 5.4 points ahead.</p>
+    <p class="closing-source"><a href="https://artificialanalysis.ai/agents/coding-agents?routers=true" target="_blank" rel="noopener noreferrer">Artificial Analysis</a> · <a href="https://www.tbench.ai/?view=table" target="_blank" rel="noopener noreferrer">tbench.ai</a> · run in Copilot CLI · list API prices, not plan pricing.</p>
+    <aside class="notes">Artificial Analysis runs each agent through its public client on its own infrastructure and reports cost, tokens and time next to the score. That matters for an orchestrator: a system calling several models could easily buy quality with extra spend. Fusion Max sits on the Pareto frontier of score versus cost. Its 95% prompt-cache hit rate ties the best among the top five, even though it moves work between models. Its edge comes mostly from terminal work: long, multi-step, verifiable tasks. On the official Terminal-Bench 4.1 leaderboard it scored 71.2%, 5.4 points ahead of Claude Code with Opus 5.5 (max) or Fable 5.2 (max), for $2.0k total evaluation cost versus $4.7k and $16.5k. Terminal-Bench is also one third of the composite index, so the two results are not fully independent. Each benchmark score is the mean of three attempts per task. This is a dated snapshot and will change.</aside>
 </section>
 
 <!-- ══════════════════════════════════════════════════════════════
